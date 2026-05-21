@@ -1,0 +1,16 @@
+import { configureStore } from '@reduxjs/toolkit';
+import productsReducer from '../features/products/model/productsSlice';
+import cartReducer from '../features/cart/model/cartSlice';
+import authReducer from '../features/auth/model/authSlice';
+import ordersReducer from '../features/orders/model/ordersSlice';
+import favoritesReducer from '../features/favorites/model/favoritesSlice';
+
+export const store = configureStore({
+  reducer: {
+    products: productsReducer,
+    cart: cartReducer,
+    auth: authReducer,
+    orders: ordersReducer,
+    favorites: favoritesReducer,
+  },
+});
