@@ -7,7 +7,7 @@
 Приклад після деплою:
 
 ```
-[dd](https://home-work-52-eight.vercel.app/)
+**https://home-work-52-eight.vercel.app/**
 ```
 
 ## Основний функціонал
